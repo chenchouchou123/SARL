@@ -1,0 +1,8 @@
+# LiDAR-HMR PRN joint order. Keep the released SARL objective by default.
+NETWORK:
+  pose_dim: 15
+  VOTE: true
+  REFINE: true
+LOSS:
+  VOTE_LOSS: true
+  PRIOR_LOSS: false

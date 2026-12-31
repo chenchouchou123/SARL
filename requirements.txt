@@ -1,0 +1,13 @@
+# Install the PyTorch build for your device first (see README).
+torch>=1.10.1
+numpy>=1.23,<2
+einops>=0.6
+PyYAML>=6
+tqdm>=4.64
+scipy>=1.9
+smplx==0.1.28
+open3d>=0.18
+# Optional visualizations and non-default stochastic depth
+matplotlib
+timm
+# CUDA training also needs matching PTv2 pointops and PyG extensions.

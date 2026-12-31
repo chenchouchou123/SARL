@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+Extra/
+smplx_models/
+save_state/
+save_data/
+*.pth
+*.pt
